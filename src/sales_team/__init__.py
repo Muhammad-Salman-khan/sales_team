@@ -1,2 +1,4 @@
-def main() -> None:
-    print("Hello from sales-team!")
+# src/sales_team/__init__.py
+from .main import main
+
+__all__ = ["main"]

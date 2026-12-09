@@ -10,3 +10,8 @@ wheels/
 .venv
 .env
 .env.local
+token.json
+credentials.json
+db1
+db1-shm
+db1-wal
